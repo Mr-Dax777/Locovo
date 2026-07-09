@@ -1,0 +1,132 @@
+.operators-section {
+    padding: 12px 0 70px;
+}
+
+.operators-section .container {
+    width: calc(100% - 40px);
+    margin: auto;
+}
+
+.operators-section .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.operators-section .section-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0;
+    line-height:1.2;
+}
+
+.operators-section .view-all {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1E40AF;
+    transition: .3s;
+}
+
+.operators-section .view-all:hover {
+    color: #17328A;
+}
+
+.operators-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 22px;
+}
+
+.operator-card {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    transition: .35s;
+    cursor: pointer;
+    border: 1px solid #edf1f7;
+}
+
+.operator-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0,0,0,.12);
+}
+
+.operator-card img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:0 auto 22px;
+    border:5px solid #F4F7FC;
+}
+
+.operator-card h3{
+    font-size:24px;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:12px;
+}
+
+.rating{
+    display:inline-block;
+    background:#E8FFF1;
+    color:#16A34A;
+    padding:7px 14px;
+    border-radius:40px;
+    font-size:16px;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.operator-card p{
+    font-size:18px;
+    color:#64748B;
+    margin-bottom:18px;
+}
+
+.operator-card a{
+    color:#1E40AF;
+    font-weight:700;
+    font-size:17px;
+    transition:.3s;
+}
+
+.operator-card a:hover{
+    color:#17328A;
+}
+
+@media(max-width:1500px){
+    .operators-grid{
+        grid-template-columns:repeat(4,1fr);
+    }
+}
+
+@media(max-width:1200px){
+    .operators-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:900px){
+    .operators-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .operators-grid{
+        grid-template-columns:1fr;
+    }
+    .operators-section .section-header{
+        flex-direction:column;
+        gap:12px;
+        align-items:flex-start;
+    }
+    .operators-section .section-title{
+        font-size:34px;
+    }
+}

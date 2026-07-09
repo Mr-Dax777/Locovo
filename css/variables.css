@@ -1,0 +1,64 @@
+:root {
+       /* COLORS */
+    --primary-color: #1E40AF;
+    --primary-hover: #18378f;
+
+    --hero-dark: #0F172A;
+    --hero-light: #1E3A8A;
+
+    --background: #F8FAFC;
+    --surface: #FFFFFF;
+
+    --text-primary: #0F172A;
+    --text-secondary: #64748B;
+
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+
+    --border-color: #E2E8F0;
+
+    /*TYPOGRAPHY */
+    --font-family: "Poppins", sans-serif;
+
+    --hero-title: 48px;
+    --section-title: 28px;
+    --card-title: 20px;
+    --body: 16px;
+    --small: 14px;
+
+    /*FONT WEIGHTS*/
+
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* SPACING */
+    --space-8: 8px;
+    --space-12: 12px;
+    --space-16: 16px;
+    --space-20: 20px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-40: 40px;
+    --space-48: 48px;
+    --space-64: 64px;
+    --space-80: 80px;
+
+       /* RADIUS */
+
+    --radius-small: 12px;
+    --radius-large: 20px;
+
+       /* SHADOW */
+    --shadow-default: 0 10px 30px rgba(0,0,0,0.08);
+    --shadow-hover: 0 15px 35px rgba(0,0,0,0.12);
+
+       /* TRANSITION */
+    --transition: all .3s ease;
+
+    /*CONTAINER*/
+    --container-width: 1320px;
+
+}
